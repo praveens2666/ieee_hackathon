@@ -1,0 +1,42 @@
+Perfect 👍 Let’s make it crystal clear for your judges.
+Here’s how you can **list the dataset sources** and **validity checks** as points:
+
+---
+
+## 📊 Datasets Referenced for Schema Design
+
+* **NASA IMS Bearing Dataset** → For vibration, bearing faults, and failure progression.
+* **NASA CMAPSS Turbofan Engine Dataset** → For degradation over cycles (used as reference for failure modeling).
+* **UCI Predictive Maintenance Dataset** → For torque, power, tool wear, and multi-machine setup.
+* **Industry Case Studies (Hydraulic Press / CNC Machine)** → For hydraulic pressure ranges, cutting machine behavior, and temperature effects.
+
+---
+
+## ✅ Why the Dataset is Valid
+
+* **Physics-based correlations applied**:
+
+  * Power ≈ Torque × Rotation Speed.
+  * Vibration increases with Tool Wear and Bearing Age.
+  * Temperature rises with higher load and operating hours.
+* **Failure Modes mapped realistically**:
+
+  * Overheating when Temp > threshold.
+  * Hydraulic Failure when Pressure unstable.
+  * Mechanical Failure linked to wear/vibration.
+* **Sensor-like behavior simulated**:
+
+  * Gaussian noise added to mimic real sensor fluctuations.
+  * Gradual degradation patterns instead of sudden random jumps.
+* **Scalable & Multi-Machine**: Covers Cutting, Bending, and Angle Cutting Machines.
+* **Range Validation**: Values restricted to real-world operating ranges (e.g., pressure 50–250 bar, torque 10–80 Nm).
+
+---
+
+⚡ So when you present, you can say:
+
+> “We built the dataset by aligning with NASA, UCI, and industry datasets, and ensured validity using physical formulas, realistic ranges, and degradation patterns. This makes the dataset suitable for ML training while covering all three machine types.”
+
+---
+
+Do you want me to also **format this as a one-slide pitch summary** (like bullet points you can show directly in hackathon slides)?
